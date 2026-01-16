@@ -1,0 +1,30 @@
+{
+    "version": 1,
+    "updated_at": "2026-01-16T04:54:00Z",
+    "plugins": [
+        {
+            "id": "fortune-cookie",
+            "name": "Biscoito da Sorte",
+            "version": "1.1.0",
+            "author": "Mole Community",
+            "description": "Gera mensagens motivacionais e frases inspiradoras aleatórias como um biscoito da sorte virtual.",
+            "signature": "community",
+            "category": "fun",
+            "package_url": "packages/fortune-cookie-v1.1.0.mole",
+            "icon": "🥠",
+            "package_hash": "28032284cdccee9baa24cce27e9e742b79c264f55f958acb5eac10f0582844ec"
+        },
+        {
+            "id": "export-zip",
+            "name": "Exportar como Zip",
+            "version": "1.1.0",
+            "author": "Mole Vault Team",
+            "description": "Exporta pastas do cofre como arquivos ZIP compactados para fácil compartilhamento.",
+            "signature": "official",
+            "category": "export",
+            "package_url": "packages/export-zip-v1.1.0.mole",
+            "icon": "📦",
+            "package_hash": "e41c68a6a9a0f0ffa20afb9dc681f84b1120bd4d91c78ea2aaa6d644fcff5a3b"
+        }
+    ]
+}
